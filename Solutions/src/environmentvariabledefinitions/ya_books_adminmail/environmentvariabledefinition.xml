@@ -1,0 +1,14 @@
+<environmentvariabledefinition schemaname="ya_books_adminmail">
+  <defaultvalue>なし</defaultvalue>
+  <description default="フローの失敗を知らせる相手のメール アドレス。「なし」のときは知らせない。複数なら ; で区切る">
+    <label description="フローの失敗を知らせる相手のメール アドレス。「なし」のときは知らせない。複数なら ; で区切る" languagecode="1041" />
+  </description>
+  <displayname default="Books 管理者のメール アドレス">
+    <label description="Books 管理者のメール アドレス" languagecode="1041" />
+  </displayname>
+  <introducedversion>1.1.0.0</introducedversion>
+  <iscustomizable>1</iscustomizable>
+  <isrequired>0</isrequired>
+  <secretstore>0</secretstore>
+  <type>100000000</type>
+</environmentvariabledefinition>
