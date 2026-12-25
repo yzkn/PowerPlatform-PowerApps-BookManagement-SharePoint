@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>ya_admin_d2bff</Name>
+  <AppVersion>2024-05-14T10:36:08Z</AppVersion>
+  <Status>Ready</Status>
+  <CreatedByClientVersion>3.24045.24.0</CreatedByClientVersion>
+  <MinClientVersion>3.24045.24.0</MinClientVersion>
+  <Tags>{"primaryDeviceWidth":"1366","primaryDeviceHeight":"768","supportsPortrait":"true","supportsLandscape":"true","primaryFormFactor":"Tablet","showStatusBar":"false","publisherVersion":"3.24045.24","minimumRequiredApiVersion":"2.2.0","hasComponent":"false","hasUnlockedComponent":"false","isUnifiedRootApp":"false","sienaVersion":"20240514T073917Z-3.24045.24.0"}</Tags>
+  <IsCdsUpgraded>0</IsCdsUpgraded>
+  <GalleryItemId xsi:nil="true"></GalleryItemId>
+  <BackgroundColor>rgba(141, 198, 63, 1)</BackgroundColor>
+  <DisplayName>Admin</DisplayName>
+  <Description xsi:nil="true"></Description>
+  <CommitMessage xsi:nil="true"></CommitMessage>
+  <Publisher xsi:nil="true"></Publisher>
+  <AuthorizationReferences>[]</AuthorizationReferences>
+  <ConnectionReferences>{"802c319e-3e71-4f89-8da2-5b3651f7bdb9":{"id":"/providers/microsoft.powerapps/apis/shared_sharepointonline","displayName":"SharePoint","iconUri":"https://connectoricons-prod.azureedge.net/releases/v1.0.1685/1.0.1685.3700/sharepointonline/icon.png","dataSources":["Books","Histories","Settings"],"dependencies":[],"dependents":[],"parameterHints":{},"parameterHintsV2":{},"isOnPremiseConnection":false,"bypassConsent":false,"dataSets":{"https://s768k.sharepoint.com/sites/Books_ya_SiteBooks":{"datasetOverride":{"name":"https://s768k.sharepoint.com/sites/Books","environmentVariableName":"ya_SiteBooks"},"dataSources":{"Books":{"tableName":"e0f031c1-742e-4580-94ac-94ee6ef08fa5","tableNameOverride":{"name":"e0f031c1-742e-4580-94ac-94ee6ef08fa5","environmentVariableName":"ya_shared_sharepointonline_f8b8227db3e142bb8e81d92a6e88e4e4"}},"Histories":{"tableName":"4a89c7ea-b8da-4a4d-b7f8-d047fabac720","tableNameOverride":{"name":"4a89c7ea-b8da-4a4d-b7f8-d047fabac720","environmentVariableName":"ya_shared_sharepointonline_303d348fd1294c0faa81cd2467edd097"}},"Settings":{"tableName":"611024f9-5830-420b-ac1d-f3411773bc6c","tableNameOverride":{"name":"611024f9-5830-420b-ac1d-f3411773bc6c","environmentVariableName":"ya_shared_sharepointonline_282bdc042a7743b38acda66f1b84d51a"}}}}},"apiTier":"Standard","actions":["providers/PowerPlatform.Governance/Operations/Read","providers/PowerPlatform.Governance/Operations/Write"],"isCustomApiSolutionAware":false},"97ba8098-bf35-4fc6-b6c0-90c2f503cfec":{"id":"/providers/microsoft.powerapps/apis/shared_ya-5fopenbd-5fac4d1f576fb1efd5","displayName":"openBD","iconUri":"https://az787822.vo.msecnd.net/defaulticons/api-dedicated.png","dataSources":["openBD"],"dependencies":[],"dependents":[],"parameterHints":{},"parameterHintsV2":{},"isOnPremiseConnection":false,"bypassConsent":false,"dataSets":{},"apiTier":"Standard","actions":["Get"],"customApiLogicalName":"ya_5Fopenbd","isCustomApiSolutionAware":true}}</ConnectionReferences>
+  <DatabaseReferences>{}</DatabaseReferences>
+  <AppComponents>[]</AppComponents>
+  <AppComponentDependencies>[]</AppComponentDependencies>
+  <CanConsumeAppPass>1</CanConsumeAppPass>
+  <CanvasAppType>0</CanvasAppType>
+  <BypassConsent>0</BypassConsent>
+  <AdminControlBypassConsent>0</AdminControlBypassConsent>
+  <EmbeddedApp xsi:nil="true"></EmbeddedApp>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <CdsDependencies>{"cdsdependencies":[{"logicalname":"ya_5Fopenbd","componenttype":372,"componenttypeplatformname":"connector"},{"logicalname":"ya_SiteBooks","componenttype":380,"componenttypeplatformname":"EnvironmentVariableDefinition"},{"logicalname":"ya_shared_sharepointonline_f8b8227db3e142bb8e81d92a6e88e4e4","componenttype":380,"componenttypeplatformname":"EnvironmentVariableDefinition"},{"logicalname":"ya_shared_sharepointonline_303d348fd1294c0faa81cd2467edd097","componenttype":380,"componenttypeplatformname":"EnvironmentVariableDefinition"},{"logicalname":"ya_shared_sharepointonline_282bdc042a7743b38acda66f1b84d51a","componenttype":380,"componenttypeplatformname":"EnvironmentVariableDefinition"}]}</CdsDependencies>
+  <IsCustomizable>1</IsCustomizable>
+  <BackgroundImageUri>/CanvasApps/ya_admin_d2bff_BackgroundImageUri</BackgroundImageUri>
+  <DocumentUri>/CanvasApps/ya_admin_d2bff_DocumentUri.msapp</DocumentUri>
+</CanvasApp>

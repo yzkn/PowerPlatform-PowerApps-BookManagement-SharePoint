@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Connector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <connectorid>ac6819bf-64bd-463e-b845-d60a7ff7b570</connectorid>
+  <description>ISBNコードを指定して、openBDから書誌・書影情報を取得するカスタムコネクタ</description>
+  <displayname>openBD</displayname>
+  <iconbrandcolor>#615195</iconbrandcolor>
+  <name>ya_5Fopenbd</name>
+  <connectortype>1</connectortype>
+  <openapidefinition>/Connector/ya_5Fopenbd_openapidefinition.json</openapidefinition>
+  <connectionparameters>/Connector/ya_5Fopenbd_connectionparameters.json</connectionparameters>
+  <policytemplateinstances>/Connector/ya_5Fopenbd_policytemplateinstances.json</policytemplateinstances>
+  <iconblob>/Connector/ya_5Fopenbd_iconblob.Png</iconblob>
+</Connector>
